@@ -23,7 +23,7 @@ h1{
     transition: all 0.3s ease;
 }
 
-.item button :hover{
+.item button:hover{
     background-color: #17466d;
     transform: scale(1.08);
     box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.3);
